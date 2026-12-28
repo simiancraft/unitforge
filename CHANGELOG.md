@@ -1,3 +1,5 @@
+## [3.3.9](https://github.com/simiancraft/unitforge/compare/v3.3.8...v3.3.9) (2026-12-28)
+
 ## [3.3.8](https://github.com/simiancraft/unitforge/compare/v3.3.7...v3.3.8) (2026-12-14)
 
 ## [3.3.7](https://github.com/simiancraft/unitforge/compare/v3.3.6...v3.3.7) (2026-11-23)
